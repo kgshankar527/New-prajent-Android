@@ -1,0 +1,15 @@
+{
+  "appId": "com.vishwakarma.attendance",
+  "appName": "VP Attendance Card",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "FirebaseAuthentication": {
+      "providers": [
+        "google.com"
+      ]
+    }
+  }
+}

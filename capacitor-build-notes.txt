@@ -1,0 +1,7 @@
+Package: com.vishwakarma.attendance
+Capacitor: 9.x
+Native Google provider: google.com
+Firebase project: vp-attendance-sync
+Web build output: dist/
+Android build: GitHub Actions / Build VP Attendance APK
+Required Android Firebase file: google-services.json (repository root; copied to android/app/)
